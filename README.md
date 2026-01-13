@@ -6,6 +6,14 @@ This repository provides a compact, well-structured starting point for building
 an AlphaZero-style chess agent: a Policy-Value neural network, a PUCT MCTS
 implementation, and small utilities for training and playing.
 
+This engine was entirely written by AI, but documented so that everyone can understand
+how it works. It's currently work in progress.
+
+Documentation
+----------
+`docs/` contains a step-by-step guided learning path through the codebase explaining
+how everything works.
+
 Quickstart
 ----------
 1. Create a virtual environment and activate it:
