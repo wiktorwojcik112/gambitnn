@@ -1,0 +1,7 @@
+# Minimal dependencies. Install torch separately if you need GPU support.
+numpy
+python-chess
+pytest
+torch
+
+# Note: pygame removed due to build issues on some macOS setups; the GUI uses tkinter (builtin).
